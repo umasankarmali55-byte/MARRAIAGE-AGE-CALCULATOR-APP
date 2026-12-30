@@ -1,0 +1,33 @@
+{
+  "name": "Husband & Wife Marriage Age Calculator",
+  "short_name": "Marriage Age",
+  "description": "Calculate exact and estimated marriage ages of both husband and wife, age difference, marriage duration, and anniversaries — 100% offline and private.",
+  "start_url": "./",
+  "scope": "./",
+  "display": "standalone",
+  "orientation": "portrait-primary",
+  "background_color": "#fdf7fb",
+  "theme_color": "#7c3aed",
+  "categories": ["utilities", "lifestyle"],
+  "lang": "en-IN",
+  "icons": [
+    {
+      "src": "./icons/icon.svg",
+      "sizes": "any",
+      "type": "image/svg+xml",
+      "purpose": "any"
+    },
+    {
+      "src": "./icons/pwa-192x192.png",
+      "sizes": "192x192",
+      "type": "image/png",
+      "purpose": "any maskable"
+    },
+    {
+      "src": "./icons/pwa-512x512.png",
+      "sizes": "512x512",
+      "type": "image/png",
+      "purpose": "any maskable"
+    }
+  ]
+}

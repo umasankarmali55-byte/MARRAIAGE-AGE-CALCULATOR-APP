@@ -1,0 +1,27 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 512 512" width="512" height="512">
+  <defs>
+    <linearGradient id="bg" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#6d28d9" />
+      <stop offset="55%" stop-color="#9333ea" />
+      <stop offset="100%" stop-color="#db2777" />
+    </linearGradient>
+    <linearGradient id="ringA" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#e0f2fe" />
+      <stop offset="100%" stop-color="#ffffff" />
+    </linearGradient>
+    <linearGradient id="ringB" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#fce7f3" />
+      <stop offset="100%" stop-color="#fbcfe8" />
+    </linearGradient>
+  </defs>
+  <rect width="512" height="512" rx="112" fill="url(#bg)" />
+  <circle cx="256" cy="256" r="204" fill="#ffffff" fill-opacity="0.08" />
+  <g fill="none" stroke-width="28" stroke-linecap="round" stroke-linejoin="round">
+    <circle cx="204" cy="272" r="88" stroke="url(#ringA)" />
+    <circle cx="308" cy="272" r="88" stroke="url(#ringB)" />
+  </g>
+  <!-- Small heart above interlocking rings -->
+  <path d="M256 174 C256 174 218 142 218 118 C218 101 232 90 245 90 C252 90 256 95 256 95 C256 95 260 90 267 90 C280 90 294 101 294 118 C294 142 256 174 256 174 Z" fill="#fff1f2" />
+  <!-- Re-stroke small arc for interlocking overlap illusion -->
+  <path d="M256 202 A88 88 0 0 1 292 272" fill="none" stroke="url(#ringA)" stroke-width="28" stroke-linecap="round" />
+</svg>
